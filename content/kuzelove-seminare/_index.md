@@ -51,7 +51,10 @@ We will never forget.
 
 ## Upcoming lecture(s)
 
-t.b.a.
+- 142\. Lecture [04.12.2026]\
+  **Evolutionary emergence of eukaryotic magnetotaxis via a tripartite syntrophic network**\
+  *Peter Vďačný* - Department of Zoology, Faculty of Natural Sciences, Comenius University Bratislava\
+  [Abstract](./abstrakty/Vdacny_Peter_abstrakt.pdf)
 
 ---
 
