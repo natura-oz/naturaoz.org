@@ -53,3 +53,4 @@ Ludmily Sedlárovej Rabanovej](./laboratorium/).
 - [dr. Daniel Jablonski (2023)](/rabanova/laureat/2023/)
 - [dr. Jakub Szabó (2024)](/rabanova/laureat/2024/)
 - [dr. Regina Sepšiová & dr. Filip Červenák (2025)](/rabanova/laureat/2025/)
+- [dr. Viktória Fabianová & dr. Karin Savková (2026)](/rabanova/laureat/2026/)
